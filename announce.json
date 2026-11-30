@@ -1,9 +1,9 @@
 {
-  "id": 53,
+  "id": 54,
   "text": {
-    "ru": "Islap duran serverler gosuldy",
-    "tk": "Islap duran serverler gosuldy",
-    "en": "Islap duran serverler gosuldy"
+    "ru": "Работающие сервера добавлены",
+    "tk": "Работающие сервера добавлены",
+    "en": "Работающие сервера добавлены"
   },
   "url": "",
   "notify": true
