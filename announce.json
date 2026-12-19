@@ -1,10 +1,10 @@
 {
-  "id": 80,
+  "id": 81,
   "text": {
-    "ru": "Added new working servers",
-    "tk": "Added new working servers",
-    "en": "Added new working servers"
+    "ru": "Обязательно подпишитесь на наш телеграм канал",
+    "tk": "Biziñ telegram kanalymyza hökman agza bolun",
+    "en": "Subscribe telegram channel"
   },
-  "url": "",
+  "url": "https://t.me/VPNArgon",
   "notify": true
 }
