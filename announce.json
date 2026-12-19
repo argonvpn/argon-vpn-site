@@ -1,10 +1,10 @@
 {
-  "id": 81,
+  "id": 82,
   "text": {
-    "ru": "Обязательно подпишитесь на наш телеграм канал",
-    "tk": "Biziñ telegram kanalymyza hökman agza bolun",
-    "en": "Subscribe telegram channel"
+    "ru": "VPN снова работает",
+    "tk": "VPN işläp başlandyr",
+    "en": "VPN снова работает"
   },
-  "url": "https://t.me/VPNArgon",
+  "url": "",
   "notify": true
 }
